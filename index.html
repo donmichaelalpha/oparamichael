@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Wimshak Eco Studios</title>
+    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: radial-gradient(circle at 30% 0%, #03030f, #000000);
+            font-family: 'Unbounded', 'Segoe UI', system-ui, sans-serif;
+            color: #f0f2f8;
+            line-height: 1.5;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem 4rem;
+        }
+        .name {
+            text-align: center;
+            font-size: 3.2rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #F5E7A3, #D4AF37, #B8860B);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            letter-spacing: -0.5px;
+        }
+        .title {
+            text-align: center;
+            font-size: 1rem;
+            color: #C9A84C;
+            border-top: 1px dashed rgba(201,168,76,0.5);
+            display: inline-block;
+            width: auto;
+            margin: 0.5rem auto 1rem;
+            padding-top: 0.7rem;
+        }
+        .bio-box {
+            background: rgba(10, 15, 30, 0.65);
+            backdrop-filter: blur(10px);
+            border-radius: 2rem;
+            padding: 2rem;
+            margin: 2rem 0;
+            border-left: 5px solid #D4AF37;
+            box-shadow: 0 20px 32px -12px rgba(0,0,0,0.5);
+        }
+        .bio-text {
+            font-size: 1rem;
+            line-height: 1.7;
+        }
+        .gallery {
+            margin: 3rem 0;
+        }
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+        .gallery-item {
+            background: #0f1222;
+            border-radius: 1.5rem;
+            overflow: hidden;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            transition: transform 0.2s ease;
+        }
+        .gallery-item:hover {
+            transform: translateY(-5px);
+            border-color: #D4AF37;
+        }
+        .gallery-img {
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            object-fit: cover;
+            display: block;
+        }
+        .gallery-caption {
+            padding: 0.8rem;
+            text-align: center;
+            font-size: 0.75rem;
+            color: #b9c8ff;
+        }
+        .links-row {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1.5rem;
+            margin: 2rem 0 2.5rem;
+        }
+        .btn {
+            background: rgba(212, 175, 55, 0.12);
+            border: 1px solid rgba(212, 175, 55, 0.5);
+            padding: 0.8rem 2rem;
+            border-radius: 60px;
+            text-decoration: none;
+            color: #F5E7A3;
+            font-weight: 500;
+            transition: 0.25s;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            backdrop-filter: blur(4px);
+        }
+        .btn:hover {
+            background: #D4AF37;
+            color: #0a0a1a;
+            border-color: #D4AF37;
+            transform: translateY(-3px);
+        }
+        .studio {
+            text-align: center;
+            background: linear-gradient(115deg, #0F1120, #080b18);
+            padding: 2rem;
+            border-radius: 3rem;
+            margin: 2rem 0;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+        }
+        .studio-name {
+            font-size: 2rem;
+            font-weight: 800;
+            letter-spacing: 2px;
+            background: linear-gradient(135deg, #F5E7A3, #D4AF37);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+        .tagline {
+            color: #C9A84C;
+            margin-top: 0.5rem;
+            font-size: 0.9rem;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 1px solid #2a2f45;
+            font-size: 0.8rem;
+            color: #8a9ac0;
+        }
+        @media (max-width: 750px) {
+            .name { font-size: 1.9rem; }
+            .bio-text { font-size: 0.9rem; }
+            .studio-name { font-size: 1.3rem; }
+            .container { padding: 1rem 1rem 3rem; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="name">Opara Michael Tochukwu</div>
+    <div style="text-align: center;"><span class="title">Christian Professional Pianist | Music Producer | Songwriter</span></div>
+
+    <div class="bio-box">
+        <div class="bio-text">
+            Opara Michael Tochukwu is a Christian professional pianist, music producer, and songwriter.<br>
+            He specialises in channelling and expressing God's Word through music, writing, and visual media.<br>
+            His work brings life to the listener, hope to the weary, and God's message to anyone who will hear.
+        </div>
+    </div>
+
+    <!-- GALLERY: SPACE FOR 2 PHOTOS -->
+    <!-- TO ADD YOUR PHOTOS: -->
+    <!-- 1. Upload your images to your GitHub repository -->
+    <!-- 2. Replace "image1.jpg" and "image2.jpg" with your actual image file names -->
+    <!-- 3. Change the captions to what you want -->
+    <div class="gallery">
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img class="gallery-img" src="image1.jpg" alt="Wimshak studio photo 1">
+                <div class="gallery-caption">Write your caption for photo 1 here</div>
+            </div>
+            <div class="gallery-item">
+                <img class="gallery-img" src="image2.jpg" alt="Wimshak studio photo 2">
+                <div class="gallery-caption">Write your caption for photo 2 here</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- YOUR SOCIAL LINKS (these work already) -->
+    <div class="links-row">
+        <a href="https://www.youtube.com/@oparamichaeltochukwu" target="_blank" class="btn"> YouTube</a>
+        <a href="https://www.facebook.com/michael.precious.07" target="_blank" class="btn"> Facebook</a>
+        <a href="mailto:oparatochiking@gmail.com" class="btn"> Email</a>
+    </div>
+
+    <div class="studio">
+        <div class="studio-name"> WIMSHAK ECO STUDIOS </div>
+        <div class="tagline">life · hope · God’s message</div>
+    </div>
+
+    <div class="footer">
+        oparatochiking@gmail.com<br>
+        © Wimshak Eco Studios
+    </div>
+</div>
+</body>
+</html>
